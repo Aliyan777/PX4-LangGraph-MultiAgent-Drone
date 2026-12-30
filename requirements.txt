@@ -1,0 +1,7 @@
+
+# Multi-agent orchestration
+langgraph>=0.2.0
+langgraph-checkpoint-sqlite>=2.0.0
+
+# PX4 drone communication
+mavsdk>=2.0.0,<4.0.0
